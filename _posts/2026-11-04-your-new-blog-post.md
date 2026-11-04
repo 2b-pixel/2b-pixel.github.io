@@ -1,4 +1,4 @@
-## What I have learned about mutations in tumor through genomic sequencing.
+## What I have learned about mutations in tumor through genomic sequencing
 
 Cancer used to be seen and defined as where it appeared in the body. Yet over the past decade and a half, scientists find—via genomic sequencing—that cancer is a disease of our DNA. 
 
